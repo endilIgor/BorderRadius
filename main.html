@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fancy Border Radius</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Nagi <span>Border Radius</span></h1>
+      <p class="subtitle">8-point full control</p>
+    </header>
+
+    <div class="workspace">
+      <!-- Corner indicator labels -->
+      <div class="corner c-tl" id="c-tl">
+        <span class="corner-name">TL</span>
+        <span class="corner-h" id="c-tl-h">50%</span>
+        <span class="corner-div">/</span>
+        <span class="corner-v" id="c-tl-v">50%</span>
+      </div>
+      <div class="corner c-tr" id="c-tr">
+        <span class="corner-name">TR</span>
+        <span class="corner-h" id="c-tr-h">50%</span>
+        <span class="corner-div">/</span>
+        <span class="corner-v" id="c-tr-v">50%</span>
+      </div>
+      <div class="corner c-bl" id="c-bl">
+        <span class="corner-name">BL</span>
+        <span class="corner-h" id="c-bl-h">50%</span>
+        <span class="corner-div">/</span>
+        <span class="corner-v" id="c-bl-v">50%</span>
+      </div>
+      <div class="corner c-br" id="c-br">
+        <span class="corner-name">BR</span>
+        <span class="corner-h" id="c-br-h">50%</span>
+        <span class="corner-div">/</span>
+        <span class="corner-v" id="c-br-v">50%</span>
+      </div>
+
+      <!-- Top horizontal sliders -->
+      <div class="h-wrap tl-h">
+        <input type="range" id="tl-h" min="0" max="100" value="50">
+      </div>
+      <div class="h-wrap tr-h">
+        <input type="range" id="tr-h" min="0" max="100" value="50" class="rev-h">
+      </div>
+
+      <!-- Shape preview -->
+      <div class="shape-wrap">
+        <div class="shape" id="shape"></div>
+      </div>
+
+      <!-- Left vertical sliders -->
+      <div class="v-wrap tl-v">
+        <input type="range" id="tl-v" min="0" max="100" value="50" class="rot-neg">
+      </div>
+      <div class="v-wrap bl-v">
+        <input type="range" id="bl-v" min="0" max="100" value="50" class="rot-pos">
+      </div>
+
+      <!-- Right vertical sliders -->
+      <div class="v-wrap tr-v">
+        <input type="range" id="tr-v" min="0" max="100" value="50" class="rot-neg">
+      </div>
+      <div class="v-wrap br-v">
+        <input type="range" id="br-v" min="0" max="100" value="50" class="rot-pos">
+      </div>
+
+      <!-- Bottom horizontal sliders -->
+      <div class="h-wrap bl-h">
+        <input type="range" id="bl-h" min="0" max="100" value="50">
+      </div>
+      <div class="h-wrap br-h">
+        <input type="range" id="br-h" min="0" max="100" value="50" class="rev-h">
+      </div>
+    </div>
+
+    <div class="output-section">
+      <div class="output-box">
+        <span class="output-label">CSS</span>
+        <code id="css-output">border-radius: 50% 50% 50% 50% / 50% 50% 50% 50%;</code>
+        <button id="copy-btn">Copy</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
